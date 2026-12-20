@@ -1,0 +1,4 @@
+# app-ads.txt для приложений Aliaksandr Bazylchyk (https://aliaksandrbazylchyk.github.io/)
+# Строку ниже выдаст AdMob после регистрации: «Приложения» → «Настройка app-ads.txt».
+# Замените pub-0000000000000000 на свой идентификатор издателя и уберите «#» в начале строки.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
